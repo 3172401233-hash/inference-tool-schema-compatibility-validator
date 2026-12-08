@@ -1,0 +1,14 @@
+{
+  "name": "inference-tool-schema-compatibility-validator",
+  "version": "1.0.0",
+  "description": "Persistent tool registry and call state machine for schema versioning, migration, cache invalidation and recovery (Node.js 24.16.0, zero dependencies).",
+  "type": "module",
+  "engines": {
+    "node": ">=24.16.0"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/demo.mjs"
+  },
+  "license": "MIT"
+}
